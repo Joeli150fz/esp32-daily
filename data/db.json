@@ -6423,6 +6423,131 @@
      "created": "2026-10-26"
     }
    ]
+  },
+  {
+   "date": "2026-12-26",
+   "items": [
+    {
+     "id": "20261226-oculos-ia",
+     "kind": "hw",
+     "t": "oculos-ia：AI视觉助手，实时语音描述",
+     "d": "基于ESP32-S3的可穿戴 AI 眼镜，针对视障人士设计。核心亮点为：感知层采用超声波传感器即时避障报警，无网即时语音提醒；描述层通过摄像头结合大模型实时生成画面文字描述；交互层支持本地语音助手及可配置的 IA 代理。项目为开源原型（非医疗设备），存在感知误差，需监督使用。",
+     "hw": "ESP32-S3 开发板 + HC-SR04 超声波模块 + 摄像头模块",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/caiovicentino/oculos-ia",
+     "stars": 8,
+     "created": "2026-12-24"
+    },
+    {
+     "id": "20261226-esp32-ham-shack-display",
+     "kind": "hw",
+     "t": "esp32-ham-shack-display：业余无线电专用大屏显示实时 DX 集群和天气",
+     "d": "基于 Waveshare ESP32-S3-Touch-LCD-7（800x480）的独立 WiFi 显示屏。实时展示 UTC 本地时钟 7 天天气预报 DX 集群 Spot（最多 3 集群）标记未确认国家带状天线状况 DXpedition 活动夜间模式 English/Romanian 语言切换。所需/未确认国家来源于 QRZ ARRL LoTW Club Log eQSL 日志库，红绿紫三色区分从未联结已联结未确认且按波段标记。He",
+     "hw": "Waveshare ESP32-S3-Touch-LCD-7 7英寸触摸屏开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Livcorse/esp32-ham-shack-display",
+     "stars": 4,
+     "created": "2026-11-13"
+    },
+    {
+     "id": "20261226-esp32-s31-camera-lab",
+     "kind": "hw",
+     "t": "esp32-s31-camera-lab：ESP32-S31 双摄像头视觉实验室",
+     "d": "基于 ESP32-S31-Korvo-1 打造的双摄像头视觉应用，实现了 USB UVC 主摄与板载 DVP 画中画预览。亮点在于本地人脸库支持三样本录入与特征比对，最多保存 4 个身份。硬件限制：当前仅验证通过 ESP32-S31-Korvo-1 平台，需配套 800×480 RGB 触摸屏及板载 OV3660 DVP 摄像头，外接 USB 摄像头必须符合 UVC 协议。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/HwzLoveDz/esp32-s31-camera-lab",
+     "stars": 4,
+     "created": "2026-09-11"
+    },
+    {
+     "id": "20261226-trax-transformable-adaptive-robotic-expl",
+     "kind": "hw",
+     "t": "TRAX-Transformable-Adaptive-Robotic-eXplorer：全地形变形四脚车机器人固件实战",
+     "d": "基于 ESP32-CAM 与 PCA9685 PWM 扩展芯片的四脚行走轮式机器人。支持实时浏览器控制、低延迟摄像头流、电机校准套件及加密 HTTPS 远程网关。硬件兼容性与固件调试是入门者的主要挑战。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Mohamxd777/TRAX-Transformable-Adaptive-Robotic-eXplorer",
+     "stars": 3,
+     "created": "2026-12-03"
+    },
+    {
+     "id": "20261226-rig-arm",
+     "kind": "hw",
+     "t": "rig_arm：ESP32-S3 支持四形态机器人固件",
+     "d": "RIG-Omni 是 ESP32-S3 的开源固件，支持机械狗、平衡车、机械臂和 TARS 行走机器人。核心功能包括语音 AI、网络传感、动画演示。官方提供浏览器在线固件刷写工具，门槛极低。",
+     "hw": "ESP32-S3 开发板",
+     "lv": "入门",
+     "s": "GitHub",
+     "u": "https://github.com/LuwuDynamics/rig_arm",
+     "stars": 3,
+     "created": "2026-11-22"
+    },
+    {
+     "id": "20261226-atoms3r-offline-voice",
+     "kind": "ai",
+     "t": "atoms3r-offline-voice：ESP32-S3 离线日语语音对话实验",
+     "d": "这是一个基于 M5Stack AtomS3R AI Chatbot Kit 的完全离线中文日文语音对话项目。核心硬件为 ESP32-S3（8MiB Flash / 8MiB PSRAM），内置 ES8311 麦克风与喇叭。项目使用 chibi-ASR 进行语音识别，StackChan 日语对话模型（约 298 万参数，极度压缩后推理）生成回复，Koyori-TTS Nano 负责语音合成，并通过 libfvad 检测语音结束。界面上采用",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/afjk/atoms3r-offline-voice",
+     "stars": 6,
+     "created": "2026-12-25"
+    },
+    {
+     "id": "20261226-xiaotai-beanbot-firmware",
+     "kind": "ai",
+     "t": "xiaotai-Beanbot-firmware：XiaoTai 赋能 ESP32-S3-CAM 双轮机器人",
+     "d": "基于 XiaoTai 0.5.5 改造的 Beanbot 固件，实现 AI 对话、微信通话与实时视频流。新增霍尔驱动 PCA9685 双轮底盘的「持续按键前进」控制，配合 K4/K5/K6 舵机与 VL6180X 悬崖防撞，虽限制前进需距离>190mm，但保留了设备对讲与多人连线等核心社交能力。",
+     "hw": "ESP32-S3-CAM 模块，PCA9685 舵机驱动芯片，VL6180X 悬崖传感器，K4/K5/K6 舵机",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Lelinhala/xiaotai-Beanbot-firmware",
+     "stars": 3,
+     "created": "2026-12-25"
+    },
+    {
+     "id": "20261226-lotus",
+     "kind": "ai",
+     "t": "lotus: 多房间语音助手：声纹识别与任务分配",
+     "d": "Lotus 是首个多人语音代理，能识别房间内每个人的声音并将请求分配给对应的 worker。支持声纹识别、说话人分离、多轮对话与自助部署，实现「每个人都有自己的助理」体验。虽需要硬件接入但代码完全开源自托管，适合打造私有化语音中心。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Indelible-GTM/lotus",
+     "stars": 3,
+     "created": "2026-12-09"
+    },
+    {
+     "id": "20261226-home-assistant-audio-speaker-v3",
+     "kind": "ai",
+     "t": "home-assistant-audio-speaker-v3：DIY 90 元书架音箱改造指南",
+     "d": "通过添加 ESP32、DAC/AMP 控制器和开源固件（SendSpin/Squeezelite），将现成的高保真被动书架音箱改造成 Home Assistant 音频中心。支持多房间同步播放不同音乐、流媒体广播及本地 TTS 通知，还能在不同房间播放不同歌曲。适配 Music Assistant 实现整屋有线或无线音频分区，是低成本构建多媒体家庭音响系统的绝佳入门方案。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "入门",
+     "s": "GitHub",
+     "u": "https://github.com/undotcom/home-assistant-audio-speaker-v3",
+     "stars": 3,
+     "created": "2026-07-19"
+    },
+    {
+     "id": "20261226-opencarmind",
+     "kind": "ai",
+     "t": "OpenCarMind：ESP32-S3 OBD2 记录器，芯片端 TinyML",
+     "d": "OpenCarMind 将 ESP32-S3 变成独立 OBD2 记录仪。读取蓝牙 ELM327 适配器数据，记录进 SD 卡或 128MB NAND。独特卖点是芯片内运行神经网络进行边缘 AI 分析，无需手机或云服务。硬核亮点在于在极限内实现本地数据处理与边缘推理。适合想要脱离手机/云完全掌控车辆数据的 DIYer。",
+     "hw": "ESP32-S3 开发板",
+     "lv": "硬核",
+     "s": "GitHub",
+     "u": "https://github.com/AlveeeRahman/OpenCarMind",
+     "stars": 3,
+     "created": "2026-11-03"
+    }
+   ]
   }
  ],
  "legacy": [
