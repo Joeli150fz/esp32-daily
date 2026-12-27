@@ -6548,6 +6548,131 @@
      "created": "2026-11-03"
     }
    ]
+  },
+  {
+   "date": "2026-12-27",
+   "items": [
+    {
+     "id": "20261227-esp32-space-observatory",
+     "kind": "hw",
+     "t": "esp32-space-observatory：$6 ESP32-C6 窗户天线解码卫星",
+     "d": "本项目利用 $6 的 ESP32-C6 开发板和贴片天线通过窗户接收卫星信号，解码 Starlink D2C、5G NR、LTE 以及 SiriusXM 等信号。配备 ESP-SDR 扩展实现盲频率定位与 3D WebGL2 星空 UI，支持虚拟试玩和多站点数据收集。",
+     "hw": "ESP32-C6 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Keven-Crick/esp32-space-observatory",
+     "stars": 151,
+     "created": "2026-12-25"
+    },
+    {
+     "id": "20261227-elv1",
+     "kind": "hw",
+     "t": "ELV1：无视频硬件实现24帧800x448电影",
+     "d": "ELV1 是一个从零构建的视频编解码器，专为 ESP32-S3 单片机设计。它在没有专用视频硬件的情况下，实现了 24 FPS 的全动态 800x448 电影播放。核心亮点是比 H.264 具有更好的压缩效率，单只需 400kbps 比特率即可流畅播放。其编解码器具备感知芯片解码成本的能力，能在 CPU 预算范围内动态分配比特与质量。该项目通过 Waveshare ESP32-S3-Touch-LCD-7 硬件平台验证了在几美元级别微控",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/emresurucu/ELV1",
+     "stars": 101,
+     "created": "2026-12-24"
+    },
+    {
+     "id": "20261227-zigbee-smartswitchd2",
+     "kind": "hw",
+     "t": "zigbee-smartswitchd2：一款带 mmWave 与音响的 ZIGBEE",
+     "d": "这是一款集成 ESP32-C6 的 ZIGBEE 路由智能墙壁开关，内置 24GHz 毫波存在感应器（可检测静坐人员）和 BME280 气候传感器，还配有双独立扬声器。设计紧凑以适配标准欧式开箱，兼容 Zigbee2MQTT。硬件虽功能丰富，但涉及 230V 交流电风险，需具备电气改造资格方可实验。",
+     "hw": "ESP32-C6-MINI-1 / HLK-LD2410 / BME280 / MAX98357A",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Jongtronics-Dev/zigbee-smartswitchd2",
+     "stars": 99,
+     "created": "2026-11-14"
+    },
+    {
+     "id": "20261227-round-gauge",
+     "kind": "hw",
+     "t": "round-gauge：可视化 ESP32 车载实时数据与离线地图",
+     "d": "基于 Waveshare ESP32-S3-Touch-AMOLED-1.75 圆屏开发的车载仪表盘，通过蓝牙 LE 读取 OBD2 实时数据（速度、转速、油温等），显示十六种可换脸皮界面。核心亮点在于集成 pmtiles 离线 OpenStreetMap 地图与转向指示，兼顾硬件受限下的离线导航需求。硬件平台单一，需自行搭配蓝牙 OBD2 适配器。",
+     "hw": "Waveshare ESP32-S3-Touch-AMOLED-1.75",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/zhengnanli/round-gauge",
+     "stars": 16,
+     "created": "2026-12-26"
+    },
+    {
+     "id": "20261227-airring",
+     "kind": "hw",
+     "t": "K2K22K2K22/AirRing：手指触控的空中鼠标新纪元",
+     "d": "AirRing 是一款基于 ESP32 的可穿戴空中鼠标，利用 MPU6050 实现 50Hz 陀螺仪流式传输，通过三个导电触点实现手指点击与拖拽控制。核心亮点在于支持 locally trained LSTM 进行手势识别，无需云端或外部 AI API，本地运行亦能实现六类自定义手势。硬件门槛适中，但需自行校准陀螺仪偏置并调整灵敏度与死区，兼顾 DIY 玩家与极客需求。",
+     "hw": "ESP32 开发板 + MPU6050 三轴陀螺仪 + 3 个导电触点",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/K2K22K2K22/AirRing",
+     "stars": 6,
+     "created": "2026-11-17"
+    },
+    {
+     "id": "20261227-esp32-s3-offline-llm-spanish",
+     "kind": "ai",
+     "t": "esp32-s3-offline-llm-spanish：在ESP32-S3上运行离线中文/西班牙",
+     "d": "在ESP32-S3 N16R8上实现100%离线中文/西班牙语大语言模型推理，无需外部库、无需Wi-Fi。基于自训练的Lyrion系列纳秒级LLM（8.56M/7M参数），采用Q4_0量化与SentencePiece BPE tokenizer，通过双核C++引擎实现约2.5 tok/s推理速率。适合离线对话、短篇叙事及步骤推理，但受限于4MB PSRAM显存上限与文本生成速率。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/kevinmm44z/esp32-s3-offline-llm-spanish",
+     "stars": 4,
+     "created": "2026-12-20"
+    },
+    {
+     "id": "20261227-wake",
+     "kind": "ai",
+     "t": "wake：phonlet-ai/wake: 一键自定义唤醒词，1MB模型离线运行",
+     "d": "支持用户自行输入任意短语生成唤醒模型，单片机仅需 1MB 内存即可部署。实现完全本地离线检测，无需云端、无需语音样本、无需训练数据。提供 C、Python、Node.js、浏览器、Android、.NET 及 ESP32-S3 等多平台 SDK，现已适配 ESP32-S3 硬件加速。适用于声控玩具、智能家电、手免提设备等对低功耗和隐私有要求的场景。",
+     "hw": "ESP32-S3",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/phonlet-ai/wake",
+     "stars": 4,
+     "created": "2026-11-24"
+    },
+    {
+     "id": "20261227-no-smoke-mcu",
+     "kind": "ai",
+     "t": "no-smoke-mcu：AI 避坑指南，防止 ESP32 误伤",
+     "d": "针对 LLM 在 ESP32/Arduino 硬件设计时的幻觉问题，提供 `SKILL.md` 技能提示文件，强制 AI 在生成固件前执行硬件工程把关，规避错误的电压引脚分配、错误的电平转换及 JSON payload 破坏等常见硬件设计错误。技术亮点在于通过系统化的技能提示实现跨模型的硬件设计守护，适合 DIY 制作者和硬件黑客防止‘烧片’风险。一个真实的限制是，默认的 AI 代码生成往往不懂具体板子的物理限制，直接输出可能导致的错误",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/tarun-sane/no-smoke-mcu",
+     "stars": 3,
+     "created": "2026-12-13"
+    },
+    {
+     "id": "20261227-mame-tts-esp32",
+     "kind": "ai",
+     "t": "mame-tts-esp32：ESP32 本地方言文字转语音",
+     "d": "针对中混合日文的文本转语音需求，在 ESP32-S3/ESP32-P4 等芯片上实现完全离线合成，无需网络即可实时生成 24kHz 音频。支持汉字、假名、英文混合输入，提供男声/女声四种音色可切换，用户可在运行时通过字典文件自定义生僻字或专有名词的读法，最多支持 2000 词条且仅占用约 4KB RAM，特别适合文本结构固定但内容动态变化的交互场景，如语音导航或状态报告。",
+     "hw": "ESP32-S3 / ESP32-P4 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/kyoro/mame-tts-esp32",
+     "stars": 3,
+     "created": "2026-12-26"
+    },
+    {
+     "id": "20261227-beecord",
+     "kind": "ai",
+     "t": "beecord：AI 录音硬件开源指南",
+     "d": "Beecord 是一套开源、本地优先的 AI 录音生态。硬件侧基于微雪 ESP32-S3-Touch-AMOLED 手表与桌面录音终端两套固件，实现按键独立录音、断电恢复及蓝牙同步；软件侧提供 macOS Studio 客户端、开放的 BuzzLink BLE 同步协议、本地转写与可选云 ASR。技术亮点包括硬件免提录音、本地 VAD 语音活动检测、以及用于无硬件调试的 BuzzLinkSim 虚拟设备，适合对隐私有要求的 AI 录音原",
+     "hw": "微雪 ESP32-S3-Touch-AMOLED-2.06 / 2.16",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/scottli139/beecord",
+     "stars": 3,
+     "created": "2026-10-14"
+    }
+   ]
   }
  ],
  "legacy": [
