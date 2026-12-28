@@ -6673,6 +6673,131 @@
      "created": "2026-10-14"
     }
    ]
+  },
+  {
+   "date": "2026-12-28",
+   "items": [
+    {
+     "id": "20261228-segmentcrew",
+     "kind": "hw",
+     "t": "SegmentCrew：彩色工人重构七段数码管每分钟一次",
+     "d": "这是一款运行在 ESP32-2432S028/廉黄显示屏上的动态七段时钟。Pixel 工人每分钟攀爬、传递亮条并重建时钟显示，实现了 C++ 软件渲染与硬件更新。硬件门槛：需 ESP32-2432S028 开发板 + ILI9341 兼容屏，首次上电需 2.4GHz Wi-Fi 与 NTP 完成时间同步。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/pcupit/SegmentCrew",
+     "stars": 53,
+     "created": "2026-12-27"
+    },
+    {
+     "id": "20261228-game",
+     "kind": "hw",
+     "t": "mtesp32/game：一个开放世界驾驶游戏，运行在 ESP32-C3 上",
+     "d": "ESP32-C3 驱动 240x240 圆形屏幕，玩家通过一个旋钮控制车辆。城市由代码实时渲染，包含岛屿、日夜循环、行人和交通系统。一旦碰撞行人会掉落金币， wanted 系统会派遣警车追捕。硬件受限下实现了完整的开放世界驾驶体验。",
+     "hw": "ESP32-C3 开发板 + 240x240 圆形显示屏 + 旋钮按键",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/mtesp32/game",
+     "stars": 26,
+     "created": "2026-12-01"
+    },
+    {
+     "id": "20261228-ledworldmap",
+     "kind": "hw",
+     "t": "LedWorldMap：LED世界地图实时展示气象与地理数据",
+     "d": "这是一款基于 ESP32 开发的 DIY LED 世界地图项目。它通过本地网页 UI 实时展示全球实时数据，包括天气（晴雨雪雾）、地震、人口密度、昼夜分布以及空气质量。核心亮点在于 8 种模块（如 Day & Night、Temperature、Weather、Air Quality、Earthquakes、Population、Draw 以及 19 种动画效果），硬件虽为 ESP32，但对软件适配和数据接口要求较高，适合有一定编程基础",
+     "hw": "ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/fatihak/LedWorldMap",
+     "stars": 8,
+     "created": "2026-12-25"
+    },
+    {
+     "id": "20261228-true-horizon",
+     "kind": "hw",
+     "t": "true-horizon：轻航空实验 standby 飞行显示：开源硬件 + WebAssembly 模拟",
+     "d": "基于 ESP32 的开源 standby 飞行显示，搭配无线传感器模块与 Android companion。内置 WebAssembly 模拟器，可直接在浏览器体验面板固件，或在七款 Seattle 场景（如发动机失效/Boeing Field 进近）中实战。强调实验性质：未获认证，未试飞，严禁作为主要参考依据。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/yegors/true-horizon",
+     "stars": 5,
+     "created": "2026-12-07"
+    },
+    {
+     "id": "20261228-geared-utility-yoke-underactuated-wcr",
+     "kind": "hw",
+     "t": "Geared-Utility-Yoke-Underactuated-WCR：双电机磁吸墙行机器人，力度与",
+     "d": "这是一款结合永磁吸附与齿轮传动的磁吸墙行车机器人。主要亮点包括：N42级 NdFeB 永磁磁阵列安装于 Q235 低碳钢压块，磁路气隙可调以平衡吸附力与运动阻力；驾驶端基于 ESP32-S3 双通道 TB6612 驱动，提供编码器反馈与四轮扩展预留。当前平台为双通道差速驱动，已实现编码器反馈，兼顾控制精度与硬件成本。",
+     "hw": "ESP32-S3 开发板 + TB6612 双通道驱动模块 + N42 NdFeB 永磁磁阵列 + Q235 低碳钢压块",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/GUYU198/Geared-Utility-Yoke-Underactuated-WCR",
+     "stars": 3,
+     "created": "2026-11-22"
+    },
+    {
+     "id": "20261228-daacoo",
+     "kind": "ai",
+     "t": "daacoo：ESP32 本地语音 AI 100+ 模型本地化实现",
+     "d": "DaaCoo 项目在 Arduino ESP32 平台实现了 RealTime Voice AI，支持 100+ 种 STT/LLM/TTS 声音管线。技术亮点在于 Secure WebSockets 安全传输与 Edge Functions 边缘计算功能，可实现 >20 分钟不间断语音对话。硬件层面采用标准 ESP32 开发板，兼容 Qwen、Mistral 等本地大模型与 MLX 系统。虽提供强大本地 AI 能力，但仍需用户自行获取",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/deepopen-com/daacoo",
+     "stars": 207,
+     "created": "2026-12-27"
+    },
+    {
+     "id": "20261228-esp32-voice-dial",
+     "kind": "ai",
+     "t": "esp32-voice-dial：无线语音遥控与 AI 陪伴一体机",
+     "d": "基于 ESP32-S3-TOUCH-AMOLED-1.75C 打造的无线语音控制器，兼具 BLE HID 宏键与 macOS AI 配套功能。支持一键麦克风输入及 Right Cmd+Shift 触发的 GPT 文本重写，实现语音转文字后的即时 Markdown 列表生成。受限于蓝牙 HID 协议与 macOS Core Audio 的交互门槛，开发平台要求熟悉 PlatformIO 与 Swift 跨平台集成。",
+     "hw": "ESP32-S3-Touch-AMOLED-1.75C",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/yuheng-66/esp32-voice-dial",
+     "stars": 11,
+     "created": "2026-12-11"
+    },
+    {
+     "id": "20261228-itwalks",
+     "kind": "ai",
+     "t": "itwalks：3D打印自组装机器人狗，Claude Code 一键改装测走路",
+     "d": "该项目提供一个可自行3D打印组装的开源机器人狗，需要12个舵机、ESP32开发板和电池。技术亮点是集成Claude Code技能，可通过自然语言请求改装（如延长腿部、加装摄像头）并自动测试走路步态。真实门槛是需要准备3D打印机、舵机和调试环境，适合有一定动手能力的入门爱好者。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "入门",
+     "s": "GitHub",
+     "u": "https://github.com/abdumutalipabay0/itwalks",
+     "stars": 6,
+     "created": "2026-12-23"
+    },
+    {
+     "id": "20261228-kome-tts-esp32",
+     "kind": "ai",
+     "t": "kome-tts-esp32：在闪存 52 KB 内实现米粒级日语合成",
+     "d": "针对 ESP32 系列（S3/C3/P4/普通版）的日语文本转语音库。无需 PSRAM 即可在 Flash 仅 52 KB、RAM 59 KB 下运行，支持假名混合汉字。虽然基础版仅支持日语，需搭配 mame-tts/es 处理英文或扩大规格，但其体积极致的压缩技术与跨芯片兼容性是硬核嵌入式音频合成的降维之作。",
+     "hw": "ESP32 / ESP32-S3 / ESP32-C3 / ESP32-P4 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/kyoro/kome-tts-esp32",
+     "stars": 4,
+     "created": "2026-12-27"
+    },
+    {
+     "id": "20261228-handsync",
+     "kind": "ai",
+     "t": "HandSync：手机镜控机械手",
+     "d": "Android 端通过 MediaPipe 追踪手部 21 个关键点并算出五指弯曲角度，通过 BLE 实时推送至 ESP32；ESP32 配合 PCA9685 驱动五路舵机，实现手势即时复刻。核心技术包括蓝牙低功耗、计算机视觉、舵机 PWM 控制，整体运行在手机本地，无需外部设备。受限于手机摄像头遮挡与环境光变化，追踪精度会有波动。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/seif665/HandSync",
+     "stars": 2,
+     "created": "2026-11-23"
+    }
+   ]
   }
  ],
  "legacy": [
