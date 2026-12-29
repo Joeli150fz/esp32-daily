@@ -6798,6 +6798,131 @@
      "created": "2026-11-23"
     }
    ]
+  },
+  {
+   "date": "2026-12-29",
+   "items": [
+    {
+     "id": "20261229-smartbrew-espresso",
+     "kind": "hw",
+     "t": "smartbrew-espresso：开源 ESP32-S3 电压咖啡机画线控制器",
+     "d": "该项目是一款基于 ESP32-S3 的开源电压咖啡机画线控制器，专为具备振动泵和开关交流泵供电的机型设计。核心功能包括压力/流量画线、重力切断、触控显示屏以及 BLE 秤集成。README 明确列出硬件门槛：仅支持配备振动泵、交流泵 feed 端口接入自家逻辑板以及低压 momentary brew button 的机型，不支持旋转泵及机械杠杆式机器。项目基于 GPL-3.0-or-later 协议，采用 PlatformIO 环境。",
+     "hw": "ESP32-S3 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/smartlife3d/smartbrew-espresso",
+     "stars": 9,
+     "created": "2026-11-25"
+    },
+    {
+     "id": "20261229-desk-knob",
+     "kind": "hw",
+     "t": "desk-knob：USB音量旋钮与Claude语音对接实验",
+     "d": "利用 Waveshare ESP32-S3-Knob-Touch-LCD-1.8 硬件，实现 USB 音量控制、桌面实时显示与语音录制。支持无线 Wi-Fi/Bluetooth 模式、蓝牙音箱输出及与 Claude 的语音交互。硬件受限于 1.8 英寸 LCD 与旋钮触控，需自行编译固件或刷入官方镜像，上手有一定学习成本。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/TimeLincoln/desk-knob",
+     "stars": 8,
+     "created": "2026-12-22"
+    },
+    {
+     "id": "20261229-miar-talk",
+     "kind": "hw",
+     "t": "miar-talk：浏览器实时接力 ESP32 语音",
+     "d": "MIAR Talk 通过 WebSocket 建立浏览器与 ESP32-S3 之间的实时音频中继。硬件层面依赖 INMP441 数字麦克风、MAX98357A 音频放大板和 HW-139 电容触控键作为推送讲话控制。软件栈涉及 C++ 固件开发、ASP.NET Core 后端与 JavaScript 前端，实现了浏览器与嵌入式设备的双向半双工语音互通。当前架构展示了物联网语音中继的可行性，但受限于 ESP32 有限的内存与 DMA 缓冲",
+     "hw": "ESP32-S3 开发板 + INMP441 数字麦克风 + MAX98357A 音频放大板 + HW-139 电容触控键",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/miarmely/miar-talk",
+     "stars": 4,
+     "created": "2026-12-19"
+    },
+    {
+     "id": "20261229-esp32-camera-mjpeg",
+     "kind": "hw",
+     "t": "esp32-camera-mjpeg：三任务并行 MJPEG 视频流",
+     "d": "基于 ESP32-CAM（OV2640）实现多客户端实时 MJPEG 视频流服务器。利用 FreeRTOS 三任务并行（抓帧/推流/连接处理）与二值信号量实现帧同步，支持多路浏览器同时观看。架构清晰展示了双核调度与摄像头驱动实践，适合进阶学习 ESP32 多任务协同。硬件需独立 5V 供电，USB-TTL  often 供电不足。",
+     "hw": "ESP32-CAM（HIWONDER S3 CAM） + OV2640 摄像头模块",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/father1-bit/esp32-camera-mjpeg",
+     "stars": 3,
+     "created": "2026-12-04"
+    },
+    {
+     "id": "20261229-lookout",
+     "kind": "hw",
+     "t": "lookout：便携式Wi-Fi/蓝牙监控探测器",
+     "d": "这是一个基于 Waveshare ESP32-C5-Touch-LCD-3.5 的手持式探测器。它能被动监听 2.4GHz 和 5GHz Wi-Fi 以及 Bluetooth 频段，将扫描到的设备信号与包含 315 条规则的白名单进行匹配，判断威胁等级（HIGH/MED/LOW）。硬件平台基于 ESP32-C5，具备 3.5 英寸触控屏幕，支持蓝牙经典和低功耗。主要检测车牌识读设备、摄像机、追踪器、无人机及各类隐蔽电子设备。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/slickrick773/lookout",
+     "stars": 3,
+     "created": "2026-12-20"
+    },
+    {
+     "id": "20261229-xiao-robot-lab",
+     "kind": "ai",
+     "t": "XIAO-Robot-Lab：给旧手机装个身体",
+     "d": "把闲置 Android 手机变成桌宠 Spark，通过 ESP32-S3 控制电机运动；基于蓝牙实现轻量交互，支持可选 LLM 规划。README 虽然简短但已验证：只需安装 APK 即可体验基础功能，手机摄像头 + 蓝牙是核心交互硬件，适合零基础快速上手，无需复杂配置。",
+     "hw": "ESP32-S3 开发板",
+     "lv": "入门",
+     "s": "GitHub",
+     "u": "https://github.com/AYproject/XIAO-Robot-Lab",
+     "stars": 137,
+     "created": "2026-12-25"
+    },
+    {
+     "id": "20261229-offgrid-os",
+     "kind": "ai",
+     "t": "offgrid-os：AI Agent模式助力离网双协议 LoRa 组网",
+     "d": "Off-Grid OS 是一款基于 ESP32-S3 的统一离网通信固件，原生整合 MeshCore 与 Meshtastic 双协议栈，支持 LILYGO T-Deck Plus 与 Heltec V3 两大硬件平台。亮点在于 Agentic AI 模式可实现语义路由与自组网优化，双 Repeater 模式可突破单跳距离限制。硬件门槛为需自行 solder ESP32-S3 开发板，需熟悉 PlatformIO 与 LoRa 协议栈方",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/marcho78/offgrid-os",
+     "stars": 9,
+     "created": "2026-12-28"
+    },
+    {
+     "id": "20261229-smart-basket",
+     "kind": "ai",
+     "t": "Smart_Basket：AI-powered smart recycling bin",
+     "d": "基于YOLO计算机视觉的AI智能回收箱，通过摄像头实时感知并分类投递物品。系统采用FastAPI后端处理逻辑，ESP32控制舵机和传动机构进行物理分拣。硬核亮点包括PyTorch CUDA加速推理与跨平台React前端展示。项目需Python 3.12+环境搭建，依赖CUDA加速卡才能发挥YOLO全性能，硬件配置有一定门槛。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "硬核",
+     "s": "GitHub",
+     "u": "https://github.com/MOHAMED020EGY01/Smart_Basket",
+     "stars": 5,
+     "created": "2026-08-28"
+    },
+    {
+     "id": "20261229-esp32-deepgram-voice-agent",
+     "kind": "ai",
+     "t": "esp32-deepgram-voice-agent：边缘 AI 对话实例",
+     "d": "基于 Deepgram Voice Agent API 的边缘语音助手项目，搭载 Waveshare ESP32-S3-Touch-AMOLED-1.75C 板载麦克风和大屏，实现 mic→STT/LLM/TTS→扬声器单 WebSocket 传输。AMOLED 屏幕实时渲染对话雷达谱图，设备完全独立运行无需外部设备。语音支持 11 种语言 151 种音色，可 mid-conversation 中途切换声音。",
+     "hw": "Waveshare ESP32-S3-Touch-AMOLED-1.75C",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/dg-edcharbeneau/esp32-deepgram-voice-agent",
+     "stars": 3,
+     "created": "2026-08-21"
+    },
+    {
+     "id": "20261229-buddy-esp32",
+     "kind": "ai",
+     "t": "buddy-esp32：ESP32+Python打造实体AI陪伴机器人",
+     "d": "BuddyESP32是一款结合ESP32硬件与Python AI大脑的实体机器人。硬件端使用ESP32驱动伺服电机实现动态动作与OLED表情；软件端集成Whisper语音识别、LLM推理与文本转语音，实现语音交互与智能响应。技术亮点在于硬件与Python AI的无缝对接，打造真正的物理AI陪伴体验。",
+     "hw": "ESP32开发板（含伺服驱动接口与OLED显示模块）",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/HIMANK9506/buddy-esp32",
+     "stars": 2,
+     "created": "2026-11-04"
+    }
+   ]
   }
  ],
  "legacy": [
