@@ -7173,6 +7173,131 @@
      "created": "2026-12-27"
     }
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "items": [
+    {
+     "id": "20270101-esp32-multiband-sdr",
+     "kind": "hw",
+     "t": "esp32-multiband-sdr：ESP32-C6 频段解锁，解锁 363-7321MHz 收",
+     "d": "基于 ESP32-C6 直接变换架构的业余无线电项目，通过固件解锁原本被锁定的频段。硬件仅需一块 ESP32-C6 开发板和 USB 线即可实现 363-492、713-972、1071-1461 以及 1800-7321MHz 的多频段接收。需注意该项目为 receive-only（接收-only），不具备发射能力。通过 USB 接口即可获取广阔的无线电频谱数据，适合对硬件调制解调感兴趣的开发者探索信号特性。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/kbeckmann/esp32-multiband-sdr",
+     "stars": 121,
+     "created": "2026-12-29"
+    },
+    {
+     "id": "20270101-yoke-air-radar",
+     "kind": "hw",
+     "t": "yoke-air-radar：用 Wi-Fi 信号雕塑山川，蓝牙绘流星，CSI 喚起湖面涟漪",
+     "d": "基于 ESP32-C3 的微型信号可视化项目。Wi-Fi 信道实时塑造山脉轮廓，蓝牙 LE 广播生成随流形流动的流星效应，CSI 数据触发屏幕涟漪与扫线动画。需配合 320×240 像素小屏使用，受限于硬件渲染性能与无法精确测量设备数量，通过信号强度与扰动幅度间接反映周围环境变化。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/caoqianism/yoke-air-radar",
+     "stars": 9,
+     "created": "2026-12-31"
+    },
+    {
+     "id": "20270101-baretooth",
+     "kind": "hw",
+     "t": "pcider/baretooth：ESP32低蓝牙实现经典音频播放",
+     "d": "BareTooth 通过软件算法为 ESP32-C3/C6/S3 嵌入 Bluetooth Classic 音频支持。它解决了这些原本只支持 BLE 的芯片无法直接驱动普通蓝牙耳机/音箱的问题，实现音乐播放、音箱模式和手机通话功能。需配合 USB 线和 Chrome/Edge 浏览器进行固件烧录与测试，硬件成本低但需自行编译或使用预置镜像。",
+     "hw": "ESP32-C3 / ESP32-C6 / ESP32-S3 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/pcider/baretooth",
+     "stars": 6,
+     "created": "2026-12-23"
+    },
+    {
+     "id": "20270101-esp32-local-ai-robot",
+     "kind": "hw",
+     "t": "esp32-local-ai-robot：97元打造带摄像头的本地AI桌面机器人",
+     "d": "这是一套不到100元成本的桌面AI机器人，核心是ESP32-S3-CAM模组处理语音和图像。亮点在于全程本地运行，零云端月费，支持Antigravity智能体一键烧录部署。硬件门槛低，但需要用户自行准备ESP32-S3开发板和摄像头模块。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "入门",
+     "s": "GitHub",
+     "u": "https://github.com/Michaelmikesllg/esp32-local-ai-robot",
+     "stars": 3,
+     "created": "2026-12-27"
+    },
+    {
+     "id": "20270101-activetrackinglantern",
+     "kind": "hw",
+     "t": "ActiveTrackingLantern：索尼ZV-E1自带蓝牙AF坐标提取直接驱动DJI云台",
+     "d": "该项目实现了索尼ZV-E1（FW 2.02）相机通过逆向工程提取内存中实时的触摸/人脸/眼部对焦坐标，并通过内置蓝牙协议直接控制DJI RS 3 Mini或RS 4云台。其核心亮点是实现了不依赖智能手机、ESP32或USB线的 standalone（独立）运行，完全在相机内存（RAM）中完成AF坐标转向指令的转换。此技术门槛在于涉及深度的蓝牙协议逆向和UIPC命令注入，属于硬核层面的逆向工程实验。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "硬核",
+     "s": "GitHub",
+     "u": "https://github.com/alexeiu/ActiveTrackingLantern",
+     "stars": 3,
+     "created": "2026-12-20"
+    },
+    {
+     "id": "20270101-claude-agent-control",
+     "kind": "ai",
+     "t": "claude-agent-control：ESP32-S3 滚动展示所有 Claude Code 会话状态",
+     "d": "一块 Waveshare ESP32-S3 Touch LCD-7 变身 LCARS 风格的代码会话大屏。它实时通过 JSON 协议轮询每台电脑的 Claude Code 会话状态，用颜色区分「工作中」、「等待」和「已完成」。硬件层面采用 LVGL 绘制界面，触控交互支持点击提升窗口、加号开启新会话，兼顾了视觉风格与实用功能，但受限于局域网内设备的探测能力，远程跨网段的监控需要额外网络配置。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/chrisbeach/claude-agent-control",
+     "stars": 5,
+     "created": "2026-11-21"
+    },
+    {
+     "id": "20270101-note4c-voice",
+     "kind": "ai",
+     "t": "note4c-voice：ESP32-S3 语音记笔记实践",
+     "d": "这是一款基于 Zectrix Note4C 开发板的语音备忘录固件，搭载 ESP32-S3 芯片、16MB Flash 与 8MB PSRAM，以及 HE042A268 400×300 彩色电子纸显示屏。用户仅需按下圆形按钮即可录音，系统将音频通过局域网内的 OpenAI 兼容服务器进行语音转文字识别，识别结果实时展示在电子纸屏幕上。设备自带 ES8311 编解码芯片采集声音，内置 7 条备忘录环形缓冲，支持浏览与删除。界面与语言设定为",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/ati/note4c-voice",
+     "stars": 2,
+     "created": "2026-11-08"
+    },
+    {
+     "id": "20270101-notplaud",
+     "kind": "ai",
+     "t": "NotPlaud：本地首选的开源 AI 记录器",
+     "d": "基于 ESP32-S3 的掌上录音设备，配备 4 个麦克风阵列；设备端本地运行 Whisper 进行语音转文字与 GGUF 模型生成摘要，无需云端服务，彻底脱离订阅与隐私顾虑。适合记录会议、访谈等场景，虽硬件成本低约 30 美元，但目前固件尚未实装真机验证，属“进阶” DIY 项目。",
+     "hw": "ESP32-S3 + 4-mic array",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/Ranbo-codez/NotPlaud",
+     "stars": 2,
+     "created": "2026-10-29"
+    },
+    {
+     "id": "20270101-dsh-dafeiyu-butler",
+     "kind": "ai",
+     "t": "dsh-dafeiyu-butler：全家桶开箱即用，人格、记忆、家居、天气、人语全链路",
+     "d": "本项目基于 DeepSeek Harness 构建，提供六个可独立使用的插件：人格系统支持三级切换且不重启；家庭记忆模块落盘存储并自动摘要；智能家居插件通过 HA 本地 REST API 统一控制灯光、空调、窗帘等实体；天气模块提供关键词直查功能；人语模式可直接朗读；语音外设固件实现 whisper.cpp 语音识别。核心优势在于插件互不依赖，用户可整套搭配或单独选取。ESP32 固件让用户随身携带，隔 Wi-Fi 即可通过语音或 IM",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/jimyddd01-coder/dsh-dafeiyu-butler",
+     "stars": 2,
+     "created": "2026-11-04"
+    },
+    {
+     "id": "20270101-echooooo",
+     "kind": "ai",
+     "t": "Echooooo：本地优先语音硬件笔记本工作台",
+     "d": "这是一个运行在macOS上的本地优先语音记忆工作台，支持通过iPhone、Apple Watch、FoloToy ESP32硬件和Plaid录音文件采集声音。使用离线ASR模型（如SenseVoice/Whisper）进行转写和纪要整理，并同步至Obsidian、NotebookLM等平台。硬件方面使用一块 ESP32 开发板实现可穿戴语音交互，离线处理保护用户隐私，无需云端订阅即可完整运行语音备忘录系统。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/zujianzhao4-coder/Echooooo",
+     "stars": 2,
+     "created": "2026-12-14"
+    }
+   ]
   }
  ],
  "legacy": [
