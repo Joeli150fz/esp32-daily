@@ -7298,6 +7298,131 @@
      "created": "2026-12-14"
     }
    ]
+  },
+  {
+   "date": "2027-01-02",
+   "items": [
+    {
+     "id": "20270102-airplay-esp32",
+     "kind": "hw",
+     "t": "airplay-esp32：ESP32-C3 低成本 AirPlay 2 支持",
+     "d": "基于 rbouteiller/airplay-esp32 的固件，让 ESP32-C3 SuperMini 通过 GY-PCM5102 声卡实现 AirPlay 2 接收。无 PSRAM 要求，实现「手机即设置、无需电脑/APP/账号」的分享体验。支持自动签名固件更新，兼容 PCM5102 I2S 协议，成本低至约 $7 即可入门 DIY 音箱。",
+     "hw": "ESP32-C3 SuperMini，GY-PCM5102 紫色声卡板",
+     "lv": "入门",
+     "s": "GitHub",
+     "u": "https://github.com/bryjohns/airplay-esp32",
+     "stars": 17,
+     "created": "2026-12-31"
+    },
+    {
+     "id": "20270102-toyota-tss2-mmwave-radar",
+     "kind": "hw",
+     "t": "toyota-tss2-mmwave-radar：从废车解锁77GHz毫米波雷达，模拟摄像头实现CA",
+     "d": "利用 ESP32-C6 独立驱动 Denso 88210-33120 77GHz 毫米波雷达，通过模拟 TSS2 车窗摄像头信号在 CAN 总线上激活雷达。解码雷达轨迹并在网页上实时显示，实现了从废车到高性能检测器的跨越。硬件限制在于需配合 CAN HAT 或 ESP32-C6 载板使用，离不开原车信号协议作为钥匙。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/antiburen/toyota-tss2-mmwave-radar",
+     "stars": 10,
+     "created": "2026-12-16"
+    },
+    {
+     "id": "20270102-depth-trainer",
+     "kind": "hw",
+     "t": "Depth-Trainer：深喉训练BDSM玩具",
+     "d": "基于 ESP32 的深度训练计数装置，利用激光测距传感器精准监测运动深度与频率。系统支持四种模式（Freeform/Reps/Endurance/Pace），双玩家独立计数与奖惩机制。通过振动玩具给予实时反馈，开源硬件与 xToys/Intiface 兼容，需自行组装电子箱体与传感器阵列。",
+     "hw": "ESP32 开发板 + 激光距离传感器 + 电动振动玩具接口 + 三按钮控制模块",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/freake190/Depth-Trainer",
+     "stars": 5,
+     "created": "2026-12-31"
+    },
+    {
+     "id": "20270102-cardputer-adv-multios",
+     "kind": "hw",
+     "t": "cardputer-adv-multios：ESP32-S3 多系统卡式电脑",
+     "d": "为 M5Stack Cardputer ADV 加装 Waveshare 2.4\" ILI9341 屏，实现 ESP-IDF v5.3.2 多 OS 统一固件。支持 DOS/Win 1.01 & 2.03（ADV86）、Linux i386 HLE 与 0-PSRAM Win32 HLE（控制台/GDI/User32），内置 BMI270 俯仰鼠标与 ES8311 音频，通过 QEMU 验证兼容性。硬核之处在于在 0 PSRAM 条件下",
+     "hw": "M5Stack Cardputer ADV (ESP32-S3FN8) + Waveshare 2.4\" Non-Touch SPI LCD (ILI9341)",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/yrlmz14/cardputer-adv-multios",
+     "stars": 4,
+     "created": "2026-12-11"
+    },
+    {
+     "id": "20270102-openwrist",
+     "kind": "hw",
+     "t": "openwrist：两枚 IMU 实时追踪高尔夫手腕姿态",
+     "d": "OpenWrist 是一款开源 DIY 高尔夫手腕传感器，利用 ESP32-S3 与两枚 BNO085 IMU 记录手腕屈/伸、外展/内展及旋转角度。设计可 3D 打印支架佩戴于前臂与手背，通过浏览器端 App 实时查看数据。项目处于活跃开发阶段，硬件、固件与 App 已可用但尚在真实挥杆测试中，存在粗糙之处与潜在校准需求，需自行组装与调试。",
+     "hw": "一块 ESP32 开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/open-flight/openwrist",
+     "stars": 4,
+     "created": "2026-12-04"
+    },
+    {
+     "id": "20270102-speaker-ai-esp32",
+     "kind": "ai",
+     "t": "speaker-ai-esp32：DIY ESP32-S3 AI 语音助理 Dex 的诞生",
+     "d": "基于 ESP32-S3-N16R8 的便携式 AI 语音助手，内置 OLED 面板与推推按键调节音量。支持印尼语/英文唤醒词 'Hi Dexter'，可切换小智云端或自建服务器。硬件为手工焊接模块，README 虽列出 Gemini Live 中继功能但实际构建以蓝牙音箱外壳原型为准，入门级玩家需面对自建服务器或自定义唤醒词的配置门槛。",
+     "hw": "ESP32-S3-N16R8 开发板 + OLED 显示层 + 手推按键 + 电池供电模块",
+     "lv": "入门",
+     "s": "GitHub",
+     "u": "https://github.com/RaihanAlfarij/speaker-ai-esp32",
+     "stars": 7,
+     "created": "2026-11-17"
+    },
+    {
+     "id": "20270102-bap",
+     "kind": "ai",
+     "t": "vietanhdev/bap：心声伴侣",
+     "d": "Bapis 一个为 Seeed SenseCAP Watcher ESP32-S3 打造的可爱中文语音助手。直接对话 Google Gemini Live，零中继服务器，音质实时。内置 LVGL 原生萌脸（23 表情带动音同步），支持 Zing MP3 同步歌词、广播收听与五位角色自定义切换。所有设置与 OTA 更新均在设备内完成，兼具独立思考与生活实用性。",
+     "hw": "Seeed SenseCAP Watcher (ESP32-S3)",
+     "lv": "入门",
+     "s": "GitHub",
+     "u": "https://github.com/vietanhdev/bap",
+     "stars": 6,
+     "created": "2026-11-16"
+    },
+    {
+     "id": "20270102-lark",
+     "kind": "ai",
+     "t": "lark：Braun与Teenage Engineering灵感的家庭声屏器",
+     "d": "基于 ESP32-S3 的血统家庭声屏器。单片运行血统语音识别与合成，本地 Parakeet STT 与 Phonon TTS 零延迟对话。通过 TCP 连接控制 ESP-VoCat v1.2 触控屏幕，实现全屋广播与定时/天气功能。硬件门槛：需配合 ESP-VoCat v1.2 触控屏使用，单片机端需承载约 915MB 稳态血统 ONNX 模型内存。",
+     "hw": "ESP32-S3 开发板 + ESP-VoCat v1.2 触控屏",
+     "lv": "硬核",
+     "s": "GitHub",
+     "u": "https://github.com/adonm/lark",
+     "stars": 4,
+     "created": "2026-11-19"
+    },
+    {
+     "id": "20270102-eva-assistente-pessoal",
+     "kind": "ai",
+     "t": "eva-assistente-pessoal：EVA个人助理登上ESP32-S3圆屏",
+     "d": "EVA是一个基于Home Assistant、Whisper、Piper和Gemini的中文/葡萄牙语本地语音助理。目前阶段0已在PC验证通过：支持中文唤醒词、本地命令执行、天气查询和语音响应。未来计划移植至ESP32-S3圆屏，但硬件成本和小型化音频处理仍是主要挑战。",
+     "hw": "ESP32-S3开发板",
+     "lv": "进阶",
+     "s": "GitHub",
+     "u": "https://github.com/viniciusodin/eva-assistente-pessoal",
+     "stars": 3,
+     "created": "2026-12-29"
+    },
+    {
+     "id": "20270102-meu-dot",
+     "kind": "ai",
+     "t": "meu-dot：智能手掌旁的 ChatGPT 圆屏伴侣",
+     "d": "基于 ESP32-S3 的 Waveshare 圆形 AMOLED 开发板，内置麦克风与喇叭。通过蓝牙低能耗将语音传输至 Android App，转为文本后连接 ChatGPT API 生成回复，返回卡片显示并播报。关键限制：需自备 OpenAI API Key，且项目为非官方爱好者开发，与 OpenAI 与 Waveshare 无关联。",
+     "hw": "ESP32-S3 圆形 AMOLED 开发板（Waveshare）+ 内置麦克风喇叭模块",
+     "lv": "入门",
+     "s": "GitHub",
+     "u": "https://github.com/Hellridergo/meu-dot",
+     "stars": 2,
+     "created": "2026-11-06"
+    }
+   ]
   }
  ],
  "legacy": [
